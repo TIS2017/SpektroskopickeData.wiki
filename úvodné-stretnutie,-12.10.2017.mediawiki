@@ -1,6 +1,6 @@
 dátum: 12.10.2017
 
-prítomní: 
+prítomní: Patrik Fašang, Martina Bodišová, Michal Chamula, Tomáš Bordáč
 
 agenda:
 
@@ -13,3 +13,16 @@ agenda:
 
 priebeh stretnutia: 
 
+1. tím má dohodnutý čas svojich stretnutí aj stretnutí s cvičiacim
+
+2. tím si rozdelil tímové roly: Martina - komunikácia, Patrik - práca, Michal - implementácia, Tomáš - dokumentácia
+
+3. tím sa stretol so zadávateľom (princíp fungovania projektu), najbližšie poukazuje podrobnosti s LabView, tím dostal USB s poslednou verziou, v pondelok sa tím stretne znovu so zadávateľom a pokúsi sa zistiť všetky  
+
+4. preštudovať zdrojové kódy, ešte ďalšie dostane tím v pondelok
+
+5. všetci sú v repozitári, vytvoriť priečinok dokumentacia/  všetko mergovať do master branch
+všetky činnosti na projekte, ktoré sa robia musia byť zastrešené nejakým issue, a tam sa o tom komunikuje
+
+6. do pondelka - preštudovať materiály, ktoré ste dostali k dispozícii
+termíny sa nám posúvajú, ale skúsiť stihnúť skompletizovať katalóg požiadaviek čo najskôr.
