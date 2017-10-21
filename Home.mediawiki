@@ -3,3 +3,5 @@ Projekt na Tvorbu informačných systémov 2017/2018, Spracovanie spektroskopick
 [[Zoznam stretnutí vývojárov]]
 
 [[Zoznam stretnutí s cvičiacim]]
+
+[[Zoznam stretnutí so zadávateľom]]
