@@ -1,1 +1,1 @@
-nieco
+[[1. stretnutie 9.10.]]
