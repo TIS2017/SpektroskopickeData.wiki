@@ -1,1 +1,1 @@
-[[1. stretnutie 9.10.]]
+[[1. stretnutie 9.10.2017]]
