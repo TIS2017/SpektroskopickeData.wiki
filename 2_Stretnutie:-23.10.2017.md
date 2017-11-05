@@ -8,4 +8,4 @@ Agenda:
 Priebeh stretnutia:
 1. Naimportovali sme zdedený projekt. Prezreli sme si vytvorené štruktúry, triedy, použité konštanty, ...
 2. Prešli sme si katalóg požiadaviek a na základe stretnutia so zadávateľom pozreli v projekte, čo máme implementovať.
-3.
+3. Potrebujeme dopísať katalóg požiadaviek, študovať kód a začať hľadať vhodné postupy na tvorbu programu.
