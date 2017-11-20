@@ -1,0 +1,13 @@
+dátum: 20.11.2017
+
+prítomní: Patrik Fašang, Michal Chamula, Tomáš Bordáč, Martina Bodišová
+neprítomní, ospravedlnení: 
+
+agenda:
+
+# Martina - študovala dokumenty, kontrolovala návrh, Patrik - kontroloval kat. pož., Tomáš - vytvoril dokument návrh, upravoval kat. pož. v poslednej verzii, Michal - pripravoval implementáciu, orientoval sa v kóde.
+
+# kat. požiadaviek - upravujeme, bud o complete nepisat, alebo ak hej, tak uviest, ze ide o optional funkcionalitu, ale popisat jeho vstupy v casti vstup, nevidim nic o vstupnom subore a ako sa hodnoty z neho posielaju do tranformacnych funkcii. nie je jasne, ako sa vybera inverzna funkcia a ani ktora funkcia ju ma pocitat, tieto informacie v katalogu chybaj,, návrh - v seq. diagrame opt ma byt alt, v návrhu mi chýba ako idú dáta von z DLL do grafu - z akých štruktúr berie graf dáta?
+nekonzistencia - kat. poziadaviek hovori iba o funkcii fast() zatial co navrh - aj v pripade veci, ktore sa maju robit v projekte hovori o funkcii complete() - treba to dat do suladu
+
+# pekny hotovy a schvaleny KP a pekny hotovy navrh s rozdelitelnou naplanovatelnou implementaciou, a testovacie scenare.
