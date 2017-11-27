@@ -1,0 +1,15 @@
+dátum: 27.11.2017
+
+prítomní: Patrik Fašang, Michal Chamula, Tomáš Bordáč, Martina Bodišová
+neprítomní, ospravedlnení: 
+
+agenda:
+
+# správy: Michal - upravoval navrh aby sedel so specifikaciou, testovacie scenare, Tomáš - vylepšoval katalóg požiadaviek, konzultoval pri tom aj s ostatnými, Patrik - upravoval katalóg požiadaviek, Martina - záznam zo štvrtkového stretnutia so zadávateľom
+
+# stav dokumentov:
+kat.poziadaviek: 3.1.1. dopisat, ze nacitanie funkcie je uz spravene v predchadz. projekte a ze okrem udajov nacitanych zo suboru uz nic ine v labview nenastavuje, len to co je uvedene v 3.2.
+3.3.1. slovo "vypíšu" ma zmiatlo. prihováram sa za používateľa namiesto užívateľa. v katalogu poziadaviek cast o funkciach nie je citatelna, nie je jasne, co je x,y,w vo funkcii sa to neobjavuje, napisat aky je definicny obor funkcie - vektor realnych cisel alebo jedno realne cislo?
+do dokumentu testovacie scenare pridat odkaz alebo priamo vlozit testovacie priklady od zadavatela
+
+do navrhu prosim doplnit podrobnosti algoritmov vypoctu jednotlivych funkcii
